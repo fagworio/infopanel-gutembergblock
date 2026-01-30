@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 2,
+  "name": "infopanel/infopanel",
+  "version": "0.1.0",
+  "title": "Info Panel",
+  "category": "widgets",
+  "icon": "info",
+  "description": "Painel de informação com variantes (info, note, success, warning, error).",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "variant": {
+      "type": "string",
+      "default": "info"
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "textdomain": "infopanel",
+  "editorScript": "file:./build/index.js",
+  "editorStyle": "file:./build/index.css",
+  "style": "file:./build/style-index.css"
+}

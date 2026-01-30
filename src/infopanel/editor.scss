@@ -1,0 +1,11 @@
+/**
+ * Editor-only styles.
+ */
+
+.wp-block-infopanel-infopanel .infopanel__body .block-editor-inner-blocks {
+	width: 100%;
+}
+
+.wp-block-infopanel-infopanel .infopanel__body .block-editor-rich-text__editable:focus {
+	box-shadow: none;
+}
