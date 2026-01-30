@@ -60,3 +60,10 @@ cd /wp-content/plugins/infopanel
 ## Notes
 - Styles are applied on both the editor and the front end.
 - Variants map to CSS classes: `infopanel--info`, `infopanel--note`, etc.
+
+## Screenshots
+### WP Editor
+![Info Panel - Information](assets/infopanel-wpeditor.png)
+
+### WP Frontend
+![Info Panel - Warning](assets/infopanel-frontend.png)
