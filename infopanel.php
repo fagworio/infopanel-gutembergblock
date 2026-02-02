@@ -1,7 +1,8 @@
 <?php
+
 /**
  * Plugin Name:       Infopanel
- * Description:       Example block scaffolded with Create Block tool.
+ * Description:       Information panel with variants: info, note, success, warning, error.
  * Version:           0.1.0
  * Requires at least: 6.8
  * Requires PHP:      7.4
